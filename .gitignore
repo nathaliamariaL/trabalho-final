@@ -1,0 +1,23 @@
+# Segredos: nunca no repositório
+.env
+
+# Ambiente virtual e cache do Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Registros de uso e dados de quem usa o aplicativo
+logs/
+dados/privados/
+dados/saidas/
+
+# Modelos baixados e índices gerados
+.modelos/
+dados/indice/
+.gradio/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
