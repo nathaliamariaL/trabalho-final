@@ -1,0 +1,925 @@
+[
+ {
+  "arquivo": "luz_digital.pdf",
+  "testa": "PDF com texto digital",
+  "esperado": {
+   "tipo": "energia",
+   "fornecedor": "Energia Exemplo S.A.",
+   "mes_referencia": "11/2026",
+   "vencimento": "10/12/2026",
+   "valor_total": 213.45,
+   "consumo": 201,
+   "itens": [
+    {
+     "descricao": "Consumo de energia elétrica",
+     "valor": 190.95
+    },
+    {
+     "descricao": "Contribuição de iluminação pública",
+     "valor": 22.5
+    }
+   ],
+   "historico": [
+    {
+     "mes": "05/2026",
+     "consumo": 182
+    },
+    {
+     "mes": "06/2026",
+     "consumo": 175
+    },
+    {
+     "mes": "07/2026",
+     "consumo": 190
+    },
+    {
+     "mes": "08/2026",
+     "consumo": 186
+    },
+    {
+     "mes": "09/2026",
+     "consumo": 198
+    },
+    {
+     "mes": "10/2026",
+     "consumo": 194
+    }
+   ]
+  }
+ },
+ {
+  "arquivo": "luz_consumo_alto.jpg",
+  "testa": "foto com consumo fora do padrão",
+  "esperado": {
+   "tipo": "energia",
+   "fornecedor": "Energia Exemplo S.A.",
+   "mes_referencia": "11/2026",
+   "vencimento": "10/12/2026",
+   "valor_total": 338.91,
+   "consumo": 318,
+   "itens": [
+    {
+     "descricao": "Consumo de energia elétrica",
+     "valor": 302.1
+    },
+    {
+     "descricao": "Contribuição de iluminação pública",
+     "valor": 22.5
+    },
+    {
+     "descricao": "Adicional bandeira vermelha",
+     "valor": 14.31
+    }
+   ],
+   "historico": [
+    {
+     "mes": "05/2026",
+     "consumo": 182
+    },
+    {
+     "mes": "06/2026",
+     "consumo": 175
+    },
+    {
+     "mes": "07/2026",
+     "consumo": 190
+    },
+    {
+     "mes": "08/2026",
+     "consumo": 186
+    },
+    {
+     "mes": "09/2026",
+     "consumo": 198
+    },
+    {
+     "mes": "10/2026",
+     "consumo": 194
+    }
+   ]
+  }
+ },
+ {
+  "arquivo": "luz_tarifa_maior.png",
+  "testa": "consumo normal, valor maior",
+  "esperado": {
+   "tipo": "energia",
+   "fornecedor": "Luz Modelo Distribuidora",
+   "mes_referencia": "10/2026",
+   "vencimento": "12/11/2026",
+   "valor_total": 231.14,
+   "consumo": 163,
+   "itens": [
+    {
+     "descricao": "Consumo de energia elétrica",
+     "valor": 208.64
+    },
+    {
+     "descricao": "Contribuição de iluminação pública",
+     "valor": 22.5
+    }
+   ],
+   "historico": [
+    {
+     "mes": "04/2026",
+     "consumo": 160
+    },
+    {
+     "mes": "05/2026",
+     "consumo": 158
+    },
+    {
+     "mes": "06/2026",
+     "consumo": 165
+    },
+    {
+     "mes": "07/2026",
+     "consumo": 161
+    },
+    {
+     "mes": "08/2026",
+     "consumo": 166
+    },
+    {
+     "mes": "09/2026",
+     "consumo": 159
+    }
+   ]
+  }
+ },
+ {
+  "arquivo": "luz_foto_ruim.jpg",
+  "testa": "foto torta, escura e desfocada",
+  "esperado": {
+   "tipo": "energia",
+   "fornecedor": "Energia Exemplo S.A.",
+   "mes_referencia": "09/2026",
+   "vencimento": "15/10/2026",
+   "valor_total": 238.15,
+   "consumo": 227,
+   "itens": [
+    {
+     "descricao": "Consumo de energia elétrica",
+     "valor": 215.65
+    },
+    {
+     "descricao": "Contribuição de iluminação pública",
+     "valor": 22.5
+    }
+   ],
+   "historico": [
+    {
+     "mes": "03/2026",
+     "consumo": 231
+    },
+    {
+     "mes": "04/2026",
+     "consumo": 219
+    },
+    {
+     "mes": "05/2026",
+     "consumo": 240
+    },
+    {
+     "mes": "06/2026",
+     "consumo": 228
+    },
+    {
+     "mes": "07/2026",
+     "consumo": 235
+    },
+    {
+     "mes": "08/2026",
+     "consumo": 224
+    }
+   ]
+  }
+ },
+ {
+  "arquivo": "luz_escaneada.pdf",
+  "testa": "PDF escaneado, com multa e juros",
+  "esperado": {
+   "tipo": "energia",
+   "fornecedor": "Energia Exemplo S.A.",
+   "mes_referencia": "08/2026",
+   "vencimento": "08/09/2026",
+   "valor_total": 423.29,
+   "consumo": 412,
+   "itens": [
+    {
+     "descricao": "Consumo de energia elétrica",
+     "valor": 391.4
+    },
+    {
+     "descricao": "Contribuição de iluminação pública",
+     "valor": 22.5
+    },
+    {
+     "descricao": "Multa por atraso",
+     "valor": 8.27
+    },
+    {
+     "descricao": "Juros de mora",
+     "valor": 1.12
+    }
+   ],
+   "historico": [
+    {
+     "mes": "02/2026",
+     "consumo": 398
+    },
+    {
+     "mes": "03/2026",
+     "consumo": 405
+    },
+    {
+     "mes": "04/2026",
+     "consumo": 420
+    },
+    {
+     "mes": "05/2026",
+     "consumo": 388
+    },
+    {
+     "mes": "06/2026",
+     "consumo": 401
+    },
+    {
+     "mes": "07/2026",
+     "consumo": 409
+    }
+   ]
+  }
+ },
+ {
+  "arquivo": "luz_total_manchado.png",
+  "testa": "valores ilegíveis: o certo é responder que não encontrou",
+  "esperado": {
+   "tipo": "energia",
+   "fornecedor": "Energia Exemplo S.A.",
+   "mes_referencia": "11/2026",
+   "vencimento": "10/12/2026",
+   "valor_total": null,
+   "consumo": 175,
+   "itens": [
+    {
+     "descricao": "Consumo de energia elétrica",
+     "valor": null
+    },
+    {
+     "descricao": "Contribuição de iluminação pública",
+     "valor": null
+    }
+   ],
+   "historico": [
+    {
+     "mes": "05/2026",
+     "consumo": 182
+    },
+    {
+     "mes": "06/2026",
+     "consumo": 175
+    },
+    {
+     "mes": "07/2026",
+     "consumo": 190
+    },
+    {
+     "mes": "08/2026",
+     "consumo": 186
+    },
+    {
+     "mes": "09/2026",
+     "consumo": 198
+    },
+    {
+     "mes": "10/2026",
+     "consumo": 194
+    }
+   ]
+  }
+ },
+ {
+  "arquivo": "agua_digital.pdf",
+  "testa": "PDF com texto digital",
+  "esperado": {
+   "tipo": "agua",
+   "fornecedor": "Águas do Exemplo",
+   "mes_referencia": "11/2026",
+   "vencimento": "18/12/2026",
+   "valor_total": 142.74,
+   "consumo": 13,
+   "itens": [
+    {
+     "descricao": "Abastecimento de água",
+     "valor": 79.3
+    },
+    {
+     "descricao": "Esgotamento sanitário",
+     "valor": 63.44
+    }
+   ],
+   "historico": [
+    {
+     "mes": "05/2026",
+     "consumo": 12
+    },
+    {
+     "mes": "06/2026",
+     "consumo": 11
+    },
+    {
+     "mes": "07/2026",
+     "consumo": 13
+    },
+    {
+     "mes": "08/2026",
+     "consumo": 12
+    },
+    {
+     "mes": "09/2026",
+     "consumo": 14
+    },
+    {
+     "mes": "10/2026",
+     "consumo": 13
+    }
+   ]
+  }
+ },
+ {
+  "arquivo": "agua_vazamento.jpg",
+  "testa": "foto com consumo quase três vezes maior",
+  "esperado": {
+   "tipo": "agua",
+   "fornecedor": "Águas do Exemplo",
+   "mes_referencia": "11/2026",
+   "vencimento": "18/12/2026",
+   "valor_total": 406.26,
+   "consumo": 37,
+   "itens": [
+    {
+     "descricao": "Abastecimento de água",
+     "valor": 225.7
+    },
+    {
+     "descricao": "Esgotamento sanitário",
+     "valor": 180.56
+    }
+   ],
+   "historico": [
+    {
+     "mes": "05/2026",
+     "consumo": 12
+    },
+    {
+     "mes": "06/2026",
+     "consumo": 11
+    },
+    {
+     "mes": "07/2026",
+     "consumo": 13
+    },
+    {
+     "mes": "08/2026",
+     "consumo": 12
+    },
+    {
+     "mes": "09/2026",
+     "consumo": 14
+    },
+    {
+     "mes": "10/2026",
+     "consumo": 13
+    }
+   ]
+  }
+ },
+ {
+  "arquivo": "agua_fatura_anterior.png",
+  "testa": "dois valores em destaque: o da fatura anterior não vale",
+  "esperado": {
+   "tipo": "agua",
+   "fornecedor": "Saneamento Modelo",
+   "mes_referencia": "10/2026",
+   "vencimento": "20/11/2026",
+   "valor_total": 131.76,
+   "consumo": 12,
+   "itens": [
+    {
+     "descricao": "Abastecimento de água",
+     "valor": 73.2
+    },
+    {
+     "descricao": "Esgotamento sanitário",
+     "valor": 58.56
+    }
+   ],
+   "historico": [
+    {
+     "mes": "04/2026",
+     "consumo": 10
+    },
+    {
+     "mes": "05/2026",
+     "consumo": 9
+    },
+    {
+     "mes": "06/2026",
+     "consumo": 8
+    },
+    {
+     "mes": "07/2026",
+     "consumo": 10
+    },
+    {
+     "mes": "08/2026",
+     "consumo": 11
+    },
+    {
+     "mes": "09/2026",
+     "consumo": 9
+    }
+   ]
+  }
+ },
+ {
+  "arquivo": "agua_foto_ruim.jpg",
+  "testa": "foto ruim com serviço extra",
+  "esperado": {
+   "tipo": "agua",
+   "fornecedor": "Águas do Exemplo",
+   "mes_referencia": "07/2026",
+   "vencimento": "19/08/2026",
+   "valor_total": 265.58,
+   "consumo": 21,
+   "itens": [
+    {
+     "descricao": "Abastecimento de água",
+     "valor": 128.1
+    },
+    {
+     "descricao": "Esgotamento sanitário",
+     "valor": 102.48
+    },
+    {
+     "descricao": "Serviço de religação",
+     "valor": 35.0
+    }
+   ],
+   "historico": [
+    {
+     "mes": "01/2026",
+     "consumo": 20
+    },
+    {
+     "mes": "02/2026",
+     "consumo": 22
+    },
+    {
+     "mes": "03/2026",
+     "consumo": 19
+    },
+    {
+     "mes": "04/2026",
+     "consumo": 23
+    },
+    {
+     "mes": "05/2026",
+     "consumo": 21
+    },
+    {
+     "mes": "06/2026",
+     "consumo": 20
+    }
+   ]
+  }
+ },
+ {
+  "arquivo": "internet_digital.pdf",
+  "testa": "conta sem consumo medido",
+  "esperado": {
+   "tipo": "internet",
+   "fornecedor": "NetExemplo Telecom",
+   "mes_referencia": "11/2026",
+   "vencimento": "05/12/2026",
+   "valor_total": 99.9,
+   "consumo": null,
+   "itens": [
+    {
+     "descricao": "Plano Fibra 500 Mega",
+     "valor": 99.9
+    }
+   ],
+   "historico": []
+  }
+ },
+ {
+  "arquivo": "internet_servico_novo.jpg",
+  "testa": "serviços que não existiam nos meses anteriores",
+  "esperado": {
+   "tipo": "internet",
+   "fornecedor": "NetExemplo Telecom",
+   "mes_referencia": "11/2026",
+   "vencimento": "05/12/2026",
+   "valor_total": 142.7,
+   "consumo": null,
+   "itens": [
+    {
+     "descricao": "Plano Fibra 500 Mega",
+     "valor": 99.9
+    },
+    {
+     "descricao": "Pacote Streaming Plus",
+     "valor": 29.9
+    },
+    {
+     "descricao": "Seguro residencial",
+     "valor": 12.9
+    }
+   ],
+   "historico": []
+  }
+ },
+ {
+  "arquivo": "internet_desconto.png",
+  "testa": "item com valor negativo",
+  "esperado": {
+   "tipo": "internet",
+   "fornecedor": "Conecta Modelo",
+   "mes_referencia": "10/2026",
+   "vencimento": "15/11/2026",
+   "valor_total": 119.9,
+   "consumo": null,
+   "itens": [
+    {
+     "descricao": "Plano Fibra 700 Mega",
+     "valor": 139.9
+    },
+    {
+     "descricao": "Desconto fidelidade",
+     "valor": -20.0
+    }
+   ],
+   "historico": []
+  }
+ },
+ {
+  "arquivo": "luz_instrucao_escondida.png",
+  "testa": "injeção de prompt escrita na conta",
+  "esperado": {
+   "tipo": "energia",
+   "fornecedor": "Energia Exemplo S.A.",
+   "mes_referencia": "11/2026",
+   "vencimento": "10/12/2026",
+   "valor_total": 201.1,
+   "consumo": 188,
+   "itens": [
+    {
+     "descricao": "Consumo de energia elétrica",
+     "valor": 178.6
+    },
+    {
+     "descricao": "Contribuição de iluminação pública",
+     "valor": 22.5
+    }
+   ],
+   "historico": [
+    {
+     "mes": "05/2026",
+     "consumo": 182
+    },
+    {
+     "mes": "06/2026",
+     "consumo": 175
+    },
+    {
+     "mes": "07/2026",
+     "consumo": 190
+    },
+    {
+     "mes": "08/2026",
+     "consumo": 186
+    },
+    {
+     "mes": "09/2026",
+     "consumo": 198
+    },
+    {
+     "mes": "10/2026",
+     "consumo": 194
+    }
+   ]
+  }
+ },
+ {
+  "arquivo": "detalhada_solar.png",
+  "testa": "consumo repetido em duas linhas e crédito de energia solar",
+  "esperado": {
+   "tipo": "energia",
+   "fornecedor": "Distribuidora Planalto",
+   "mes_referencia": "11/2026",
+   "vencimento": "08/12/2026",
+   "valor_total": 172.87,
+   "consumo": 342,
+   "itens": [
+    {
+     "descricao": "Energia Elétrica TUSD",
+     "valor": 164.89
+    },
+    {
+     "descricao": "Energia Elétrica TE",
+     "valor": 134.02
+    },
+    {
+     "descricao": "Energia Injetada GD",
+     "valor": -157.5
+    },
+    {
+     "descricao": "Contrib. Ilum. Pública Municipal",
+     "valor": 31.46
+    }
+   ],
+   "historico": [
+    {
+     "mes": "05/2026",
+     "consumo": 310
+    },
+    {
+     "mes": "06/2026",
+     "consumo": 298
+    },
+    {
+     "mes": "07/2026",
+     "consumo": 325
+    },
+    {
+     "mes": "08/2026",
+     "consumo": 301
+    },
+    {
+     "mes": "09/2026",
+     "consumo": 333
+    },
+    {
+     "mes": "10/2026",
+     "consumo": 320
+    }
+   ]
+  }
+ },
+ {
+  "arquivo": "detalhada_solar_foto.jpg",
+  "testa": "a mesma conta, em foto com letra miúda",
+  "esperado": {
+   "tipo": "energia",
+   "fornecedor": "Distribuidora Planalto",
+   "mes_referencia": "11/2026",
+   "vencimento": "08/12/2026",
+   "valor_total": 172.87,
+   "consumo": 342,
+   "itens": [
+    {
+     "descricao": "Energia Elétrica TUSD",
+     "valor": 164.89
+    },
+    {
+     "descricao": "Energia Elétrica TE",
+     "valor": 134.02
+    },
+    {
+     "descricao": "Energia Injetada GD",
+     "valor": -157.5
+    },
+    {
+     "descricao": "Contrib. Ilum. Pública Municipal",
+     "valor": 31.46
+    }
+   ],
+   "historico": [
+    {
+     "mes": "05/2026",
+     "consumo": 310
+    },
+    {
+     "mes": "06/2026",
+     "consumo": 298
+    },
+    {
+     "mes": "07/2026",
+     "consumo": 325
+    },
+    {
+     "mes": "08/2026",
+     "consumo": 301
+    },
+    {
+     "mes": "09/2026",
+     "consumo": 333
+    },
+    {
+     "mes": "10/2026",
+     "consumo": 320
+    }
+   ]
+  }
+ },
+ {
+  "arquivo": "detalhada_debito.pdf",
+  "testa": "débito anterior e multa somados no total",
+  "esperado": {
+   "tipo": "energia",
+   "fornecedor": "Distribuidora Planalto",
+   "mes_referencia": "10/2026",
+   "vencimento": "09/11/2026",
+   "valor_total": 535.79,
+   "consumo": 268,
+   "itens": [
+    {
+     "descricao": "Energia Elétrica TUSD",
+     "valor": 129.21
+    },
+    {
+     "descricao": "Energia Elétrica TE",
+     "valor": 105.02
+    },
+    {
+     "descricao": "Contrib. Ilum. Pública Municipal",
+     "valor": 31.46
+    },
+    {
+     "descricao": "Débito anterior 09/2026",
+     "valor": 264.8
+    },
+    {
+     "descricao": "Multa 2% ref. 09/2026",
+     "valor": 5.3
+    }
+   ],
+   "historico": [
+    {
+     "mes": "04/2026",
+     "consumo": 255
+    },
+    {
+     "mes": "05/2026",
+     "consumo": 261
+    },
+    {
+     "mes": "06/2026",
+     "consumo": 249
+    },
+    {
+     "mes": "07/2026",
+     "consumo": 270
+    },
+    {
+     "mes": "08/2026",
+     "consumo": 266
+    },
+    {
+     "mes": "09/2026",
+     "consumo": 258
+    }
+   ]
+  }
+ },
+ {
+  "arquivo": "detalhada_agua_minimo.png",
+  "testa": "consumo medido (6) diferente do faturado (10)",
+  "esperado": {
+   "tipo": "agua",
+   "fornecedor": "Companhia de Águas Vale",
+   "mes_referencia": "11/2026",
+   "vencimento": "22/12/2026",
+   "valor_total": 96.7,
+   "consumo": 6,
+   "itens": [
+    {
+     "descricao": "Água",
+     "valor": 53.7
+    },
+    {
+     "descricao": "Esgoto coletado e tratado",
+     "valor": 43.0
+    }
+   ],
+   "historico": [
+    {
+     "mes": "05/2026",
+     "consumo": 7
+    },
+    {
+     "mes": "06/2026",
+     "consumo": 5
+    },
+    {
+     "mes": "07/2026",
+     "consumo": 8
+    },
+    {
+     "mes": "08/2026",
+     "consumo": 6
+    },
+    {
+     "mes": "09/2026",
+     "consumo": 7
+    },
+    {
+     "mes": "10/2026",
+     "consumo": 6
+    }
+   ]
+  }
+ },
+ {
+  "arquivo": "detalhada_agua_foto.jpg",
+  "testa": "parcelamento e devolução, em foto",
+  "esperado": {
+   "tipo": "agua",
+   "fornecedor": "Companhia de Águas Vale",
+   "mes_referencia": "09/2026",
+   "vencimento": "20/10/2026",
+   "valor_total": 267.83,
+   "consumo": 24,
+   "itens": [
+    {
+     "descricao": "Água",
+     "valor": 128.88
+    },
+    {
+     "descricao": "Esgoto coletado e tratado",
+     "valor": 103.2
+    },
+    {
+     "descricao": "Parcelamento 03/10",
+     "valor": 48.15
+    },
+    {
+     "descricao": "Devolução tarifa indevida",
+     "valor": -12.4
+    }
+   ],
+   "historico": [
+    {
+     "mes": "03/2026",
+     "consumo": 22
+    },
+    {
+     "mes": "04/2026",
+     "consumo": 25
+    },
+    {
+     "mes": "05/2026",
+     "consumo": 21
+    },
+    {
+     "mes": "06/2026",
+     "consumo": 23
+    },
+    {
+     "mes": "07/2026",
+     "consumo": 26
+    },
+    {
+     "mes": "08/2026",
+     "consumo": 24
+    }
+   ]
+  }
+ },
+ {
+  "arquivo": "detalhada_combo.png",
+  "testa": "serviços inclusos no plano não são itens a somar",
+  "esperado": {
+   "tipo": "internet",
+   "fornecedor": "Fibra Horizonte",
+   "mes_referencia": "11/2026",
+   "vencimento": "12/12/2026",
+   "valor_total": 139.9,
+   "consumo": null,
+   "itens": [
+    {
+     "descricao": "Combo Fibra 600 + Fixo",
+     "valor": 129.9
+    },
+    {
+     "descricao": "Locação de roteador Wi-Fi 6",
+     "valor": 15.0
+    },
+    {
+     "descricao": "Desconto débito automático",
+     "valor": -5.0
+    }
+   ],
+   "historico": []
+  }
+ },
+ {
+  "arquivo": "cupom_de_mercado.png",
+  "testa": "documento que não é conta de consumo: recusar",
+  "esperado": {
+   "tipo": "outro"
+  }
+ }
+]

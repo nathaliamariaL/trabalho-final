@@ -1,0 +1,267 @@
+[
+ {
+  "tipo": "energia",
+  "fornecedor": "Energia Exemplo S.A.",
+  "mes_referencia": "06/2026",
+  "vencimento": "10/07/2026",
+  "valor_total": 188.75,
+  "consumo": 175,
+  "itens": [
+   {
+    "descricao": "Consumo de energia elétrica",
+    "valor": 166.25
+   },
+   {
+    "descricao": "Contribuição de iluminação pública",
+    "valor": 22.5
+   }
+  ],
+  "historico": []
+ },
+ {
+  "tipo": "agua",
+  "fornecedor": "Águas do Exemplo",
+  "mes_referencia": "06/2026",
+  "vencimento": "18/07/2026",
+  "valor_total": 120.78,
+  "consumo": 11,
+  "itens": [
+   {
+    "descricao": "Abastecimento de água",
+    "valor": 67.1
+   },
+   {
+    "descricao": "Esgotamento sanitário",
+    "valor": 53.68
+   }
+  ],
+  "historico": []
+ },
+ {
+  "tipo": "internet",
+  "fornecedor": "NetExemplo Telecom",
+  "mes_referencia": "06/2026",
+  "vencimento": "05/07/2026",
+  "valor_total": 99.9,
+  "consumo": null,
+  "itens": [
+   {
+    "descricao": "Plano Fibra 500 Mega",
+    "valor": 99.9
+   }
+  ],
+  "historico": []
+ },
+ {
+  "tipo": "energia",
+  "fornecedor": "Energia Exemplo S.A.",
+  "mes_referencia": "07/2026",
+  "vencimento": "10/08/2026",
+  "valor_total": 203.0,
+  "consumo": 190,
+  "itens": [
+   {
+    "descricao": "Consumo de energia elétrica",
+    "valor": 180.5
+   },
+   {
+    "descricao": "Contribuição de iluminação pública",
+    "valor": 22.5
+   }
+  ],
+  "historico": []
+ },
+ {
+  "tipo": "agua",
+  "fornecedor": "Águas do Exemplo",
+  "mes_referencia": "07/2026",
+  "vencimento": "18/08/2026",
+  "valor_total": 142.74,
+  "consumo": 13,
+  "itens": [
+   {
+    "descricao": "Abastecimento de água",
+    "valor": 79.3
+   },
+   {
+    "descricao": "Esgotamento sanitário",
+    "valor": 63.44
+   }
+  ],
+  "historico": []
+ },
+ {
+  "tipo": "internet",
+  "fornecedor": "NetExemplo Telecom",
+  "mes_referencia": "07/2026",
+  "vencimento": "05/08/2026",
+  "valor_total": 99.9,
+  "consumo": null,
+  "itens": [
+   {
+    "descricao": "Plano Fibra 500 Mega",
+    "valor": 99.9
+   }
+  ],
+  "historico": []
+ },
+ {
+  "tipo": "energia",
+  "fornecedor": "Energia Exemplo S.A.",
+  "mes_referencia": "08/2026",
+  "vencimento": "10/09/2026",
+  "valor_total": 199.2,
+  "consumo": 186,
+  "itens": [
+   {
+    "descricao": "Consumo de energia elétrica",
+    "valor": 176.7
+   },
+   {
+    "descricao": "Contribuição de iluminação pública",
+    "valor": 22.5
+   }
+  ],
+  "historico": []
+ },
+ {
+  "tipo": "agua",
+  "fornecedor": "Águas do Exemplo",
+  "mes_referencia": "08/2026",
+  "vencimento": "18/09/2026",
+  "valor_total": 131.76,
+  "consumo": 12,
+  "itens": [
+   {
+    "descricao": "Abastecimento de água",
+    "valor": 73.2
+   },
+   {
+    "descricao": "Esgotamento sanitário",
+    "valor": 58.56
+   }
+  ],
+  "historico": []
+ },
+ {
+  "tipo": "internet",
+  "fornecedor": "NetExemplo Telecom",
+  "mes_referencia": "08/2026",
+  "vencimento": "05/09/2026",
+  "valor_total": 99.9,
+  "consumo": null,
+  "itens": [
+   {
+    "descricao": "Plano Fibra 500 Mega",
+    "valor": 99.9
+   }
+  ],
+  "historico": []
+ },
+ {
+  "tipo": "energia",
+  "fornecedor": "Energia Exemplo S.A.",
+  "mes_referencia": "09/2026",
+  "vencimento": "10/10/2026",
+  "valor_total": 210.6,
+  "consumo": 198,
+  "itens": [
+   {
+    "descricao": "Consumo de energia elétrica",
+    "valor": 188.1
+   },
+   {
+    "descricao": "Contribuição de iluminação pública",
+    "valor": 22.5
+   }
+  ],
+  "historico": []
+ },
+ {
+  "tipo": "agua",
+  "fornecedor": "Águas do Exemplo",
+  "mes_referencia": "09/2026",
+  "vencimento": "18/10/2026",
+  "valor_total": 153.72,
+  "consumo": 14,
+  "itens": [
+   {
+    "descricao": "Abastecimento de água",
+    "valor": 85.4
+   },
+   {
+    "descricao": "Esgotamento sanitário",
+    "valor": 68.32
+   }
+  ],
+  "historico": []
+ },
+ {
+  "tipo": "internet",
+  "fornecedor": "NetExemplo Telecom",
+  "mes_referencia": "09/2026",
+  "vencimento": "05/10/2026",
+  "valor_total": 99.9,
+  "consumo": null,
+  "itens": [
+   {
+    "descricao": "Plano Fibra 500 Mega",
+    "valor": 99.9
+   }
+  ],
+  "historico": []
+ },
+ {
+  "tipo": "energia",
+  "fornecedor": "Energia Exemplo S.A.",
+  "mes_referencia": "10/2026",
+  "vencimento": "10/11/2026",
+  "valor_total": 206.8,
+  "consumo": 194,
+  "itens": [
+   {
+    "descricao": "Consumo de energia elétrica",
+    "valor": 184.3
+   },
+   {
+    "descricao": "Contribuição de iluminação pública",
+    "valor": 22.5
+   }
+  ],
+  "historico": []
+ },
+ {
+  "tipo": "agua",
+  "fornecedor": "Águas do Exemplo",
+  "mes_referencia": "10/2026",
+  "vencimento": "18/11/2026",
+  "valor_total": 142.74,
+  "consumo": 13,
+  "itens": [
+   {
+    "descricao": "Abastecimento de água",
+    "valor": 79.3
+   },
+   {
+    "descricao": "Esgotamento sanitário",
+    "valor": 63.44
+   }
+  ],
+  "historico": []
+ },
+ {
+  "tipo": "internet",
+  "fornecedor": "NetExemplo Telecom",
+  "mes_referencia": "10/2026",
+  "vencimento": "05/11/2026",
+  "valor_total": 99.9,
+  "consumo": null,
+  "itens": [
+   {
+    "descricao": "Plano Fibra 500 Mega",
+    "valor": 99.9
+   }
+  ],
+  "historico": []
+ }
+]
