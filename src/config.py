@@ -1,7 +1,6 @@
 """Configuração: modelos por tarefa, preços e leitura das chaves. Nenhuma chave é escrita aqui.
 
-As chaves ficam no .env desta pasta. Se ele não existir, vale o .env da pasta de cima
-(é o caso de quem guarda este projeto dentro do projeto da disciplina).
+As chaves ficam no .env desta pasta, criado a partir do .env.example.
 """
 import os
 from pathlib import Path
@@ -10,7 +9,6 @@ from dotenv import load_dotenv
 
 RAIZ = Path(__file__).resolve().parents[1]
 load_dotenv(RAIZ / ".env")
-load_dotenv(RAIZ.parent / ".env")               # não sobrescreve o que já foi lido
 
 # Todos aceitam o formato da API da OpenAI: mudam o endereço e a chave.
 PROVEDORES = {
@@ -38,7 +36,7 @@ PRECOS = {
 # US$ por hora de áudio transcrito; cobra-se no mínimo 10 segundos por pedido.
 PRECOS_AUDIO = {"whisper-large-v3-turbo": 0.04, "gpt-4o-mini-transcribe": 0.18}
 
-PROMPT_EXTRACAO = "extracao_v1"                 # a v2 só entra em uso depois de medida nas 21 contas (ver avaliacao/)
+PROMPT_EXTRACAO = "extracao_v1"                 # v1: 159/161 campos e 1 erro silencioso; a v2 fez 158/161 e 3 silenciosos (ver avaliacao/)
 PROMPT_CONVERSA = "conversa_v2"
 LADO_MAX = 1280                                 # lado maior da imagem enviada, em pixels
 VOZ = "pt-BR-FranciscaNeural"

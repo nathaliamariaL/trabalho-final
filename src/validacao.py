@@ -1,12 +1,24 @@
 """Regras de conferência: o Pydantic garante o formato; aqui se confere se os valores fazem sentido juntos.
 
 Nenhuma conta é salva sem a pessoa confirmar. Estas regras dizem onde ela deve olhar com mais atenção.
+soma_diferente também é usada por historico.salvar: conta cuja soma dos itens não bate com o total não é salva.
 """
 from datetime import date, datetime
 
+from src.alertas import reais
 from src.esquemas import UNIDADES, Conta
 
 TOLERANCIA = 0.05                               # diferença aceita entre o total e a soma dos itens
+
+
+def soma_diferente(conta: Conta) -> str | None:
+    """Frase com a diferença entre a soma dos itens e o total; None quando batem ou não dá para somar."""
+    valores = [i.valor for i in conta.itens]
+    if not valores or None in valores or conta.valor_total is None:
+        return None
+    if abs(sum(valores) - conta.valor_total) <= TOLERANCIA:
+        return None
+    return f"a soma dos itens ({reais(sum(valores))}) é diferente do total ({reais(conta.valor_total)})"
 
 
 def conferir(conta: Conta, hoje=None) -> list[str]:
@@ -28,8 +40,8 @@ def conferir(conta: Conta, hoje=None) -> list[str]:
         problemas.append("nenhum item da conta foi encontrado")
     elif None in valores:
         problemas.append("há item sem valor legível")
-    elif conta.valor_total is not None and abs(sum(valores) - conta.valor_total) > TOLERANCIA:
-        problemas.append(f"a soma dos itens (R$ {sum(valores):.2f}) é diferente do total (R$ {conta.valor_total:.2f})")
+    elif diferenca := soma_diferente(conta):
+        problemas.append(diferenca)
 
     referencia = None
     if conta.mes_referencia is None:

@@ -89,6 +89,7 @@ def conversar(mensagem, historico_chat, contas, memoria, em_voz):
             yield "_Ouvindo o áudio..._", None, ""
             fala = transcrever(mensagem["files"][0])
             prefixo, texto = f"_Entendi:_ «{fala}»\n\n", f"{texto} {fala}".strip()
+            yield tela.sem_latex(prefixo + "_Pensando..._"), None, ""     # mostra o que entendeu antes de responder
         if not texto:
             raise gr.Error("Escreva ou grave uma pergunta.")
         anteriores, resposta, info = tela.mensagens_de_texto(historico_chat), prefixo, {}
@@ -97,6 +98,8 @@ def conversar(mensagem, historico_chat, contas, memoria, em_voz):
             yield tela.sem_latex(resposta), None, ""
     except FalhaNoModelo as erro:
         raise gr.Error(str(erro))
+    if em_voz:                                  # a voz só fica pronta depois da resposta inteira: avisa a espera
+        yield tela.sem_latex(resposta), None, "_Gerando a voz da resposta (alguns segundos)..._"
     audio = sintetizar(info["texto"]) if em_voz else None
     if em_voz and audio is None:
         gr.Warning("A voz não está disponível agora; a resposta segue em texto.", title="Sem áudio")

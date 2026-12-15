@@ -97,13 +97,17 @@ class Alertas(unittest.TestCase):
 
 class HistoricoEConversa(unittest.TestCase):
     def test_mesma_conta_e_trocada_e_nao_duplicada(self):
-        lista = salvar(salvar(de_exemplo(), conta()), conta(valor_total=300))
+        lista = salvar(salvar(de_exemplo(), conta()), conta(valor_total=300, itens=[{"descricao": "Consumo", "valor": 300}]))
         self.assertEqual(len(lista), 16)
         self.assertEqual(lista[-1]["valor_total"], 300)
 
     def test_conta_incompleta_nao_entra(self):
         with self.assertRaises(ValueError):
             salvar([], conta(valor_total=None))
+
+    def test_total_que_nao_bate_com_os_itens_nao_entra(self):
+        with self.assertRaisesRegex(ValueError, "soma dos itens"):
+            salvar([], conta(valor_total=300))
 
     def test_contexto_traz_totais_calculados(self):
         texto = montar_contexto(de_exemplo())

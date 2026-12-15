@@ -1,17 +1,18 @@
 # Conta Clara
 
-Aplicativo que lê contas de luz, água e internet (foto ou PDF), organiza os valores mês a mês e avisa quando algo foge do padrão. Também responde perguntas sobre as contas, por texto ou áudio.
+Aplicativo que lê contas de luz, água e internet — em foto ou PDF —, organiza os valores por mês e alerta quando identifica algo fora do padrão. Também responde a perguntas sobre as contas por texto ou áudio.
 
-Trabalho final da disciplina Desenvolvimento de Aplicações Interativas com LLMs Multimodais (PUC Minas).
+Trabalho final da disciplina Desenvolvimento de Aplicações Interativas com LLMs Multimodais, da PUC Minas.
+
 Autoria: Nathália Maria Lima Oliveira.
 
 ![Conta lida e pronta para conferir](docs/leitura.png)
 
 ## O que ele faz
 
-1. **Enviar conta:** o modelo de visão lê a foto ou o PDF e devolve os dados organizados. O aplicativo confere se eles fecham (por exemplo, se a soma dos itens bate com o total), mostra onde olhar e só salva depois da sua confirmação.
-2. **Minhas contas:** tabela, gráficos e alertas. Cada conta é comparada com a mediana dos seis meses anteriores.
-3. **Perguntar:** conversa sobre as contas salvas, com entrada por texto ou áudio, resposta em voz opcional e escolha da memória.
+1. **Enviar conta:** o modelo de visão lê a foto ou o PDF e retorna os dados organizados. O aplicativo verifica se os valores fecham — por exemplo, se a soma dos itens corresponde ao total —, indica os pontos que exigem atenção e só salva após a confirmação da pessoa usuária. Se a soma dos itens não corresponder ao total, a conta só poderá ser salva após a correção.
+2. **Minhas contas:** reúne tabela, gráficos e alertas. Cada conta é comparada à mediana dos seis meses anteriores.
+3. **Perguntar:** permite conversar sobre as contas salvas, com entrada por texto ou áudio, resposta por voz opcional e seleção do tipo de memória.
 
 | Alertas do mês | Conversa | Aviso de erro: limite de uso |
 |---|---|---|
@@ -46,7 +47,7 @@ Abra o `.env` e preencha `GROQ_API_KEY`. Depois:
 
 Acesse <http://127.0.0.1:7860>. Para experimentar, clique em **Carregar contas de exemplo** na segunda aba e depois leia `luz_consumo_alto.jpg` na primeira.
 
-O plano gratuito do Groq aceita 200 mil tokens por dia no modelo de visão, o que dá perto de 70 contas. Quando o limite acaba, o aplicativo informa em quanto tempo tentar de novo. Com `GEMINI_API_KEY` ou `OPENAI_API_KEY` no `.env`, o outro provedor entra como reserva.
+O plano gratuito do Groq permite até 200 mil tokens por dia no modelo de visão, o que equivale a aproximadamente 70 contas. Quando o limite é atingido, o aplicativo informa em quanto tempo é possível tentar novamente. Com `GEMINI_API_KEY` ou `OPENAI_API_KEY` no `.env`, o respectivo provedor é usado como reserva.
 
 ## Como funciona
 

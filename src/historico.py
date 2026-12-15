@@ -30,6 +30,9 @@ def salvar(historico, conta):
     conta = Conta.model_validate(conta).model_dump()          # só entra no histórico o que é válido
     if conta["tipo"] not in TIPOS or not conta["mes_referencia"] or conta["valor_total"] is None:
         raise ValueError("Para salvar, a conta precisa de tipo, mês de referência e total a pagar.")
+    from src.validacao import soma_diferente                   # importado aqui para evitar ciclo (validacao → alertas → historico)
+    if diferenca := soma_diferente(Conta.model_validate(conta)):
+        raise ValueError(f"Não salvei: {diferenca}. Confira o total e os itens na conta e corrija o que estiver errado.")
     nova = [c for c in historico if chave(c) != chave(conta)] + [conta]
     return sorted(nova, key=lambda c: (ordem(c["mes_referencia"]), c["tipo"]))
 

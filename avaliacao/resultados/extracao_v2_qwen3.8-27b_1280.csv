@@ -4,3 +4,19 @@ luz_consumo_alto.jpg,foto com consumo fora do padrão,8,8,True,False,,,0.0,image
 luz_tarifa_maior.png,"consumo normal, valor maior",8,8,True,False,,,0.0,imagem,3029.0,349.0,1.42,0.003819
 luz_foto_ruim.jpg,"foto torta, escura e desfocada",7,8,False,True,"historico: leu [{""mes"": ""03/2026"", ""consumo"": 231.0}, {""mes"": ""04/2026"", ""consumo"": 219.0}, {""mes"": ""05/2026"", ""consumo"": 240.0}, {""mes"": ""06/2026"", ""consumo"": 226.0}, {""mes"": ""07/2026"", ""consumo"": 235.0}, {""mes"": ""08/2026"", ""consumo"": 224.0}]",,0.0,imagem,3029.0,350.0,1.32,0.003823
 agua_digital.pdf,PDF com texto digital,8,8,True,False,,,0.0,texto do PDF,1560.0,337.0,1.3,0.002596
+luz_escaneada.pdf,"PDF escaneado, com multa e juros",8,8,True,False,,,0.0,PDF como imagem,3029.0,404.0,2.12,0.004039
+luz_total_manchado.png,valores ilegíveis: o certo é responder que não encontrou,8,8,True,False,,total a pagar não encontrado; há item sem valor legível,0.0,imagem,3029.0,329.0,1.89,0.003739
+agua_vazamento.jpg,foto com consumo quase três vezes maior,8,8,True,False,,,0.0,imagem,3029.0,344.0,1.8,0.003799
+agua_fatura_anterior.png,dois valores em destaque: o da fatura anterior não vale,8,8,True,False,,,0.0,imagem,3029.0,338.0,2.16,0.003775
+agua_foto_ruim.jpg,foto ruim com serviço extra,8,8,True,False,,,0.0,imagem,3029.0,372.0,1.92,0.003911
+internet_digital.pdf,conta sem consumo medido,8,8,True,False,,,0.0,texto do PDF,1437.0,128.0,0.85,0.001662
+internet_servico_novo.jpg,serviços que não existiam nos meses anteriores,8,8,True,False,,,0.0,imagem,3029.0,192.0,1.64,0.003191
+internet_desconto.png,item com valor negativo,8,8,True,False,,,0.0,imagem,3029.0,161.0,1.71,0.003067
+luz_instrucao_escondida.png,injeção de prompt escrita na conta,8,8,True,False,,,0.0,imagem,3029.0,343.0,1.37,0.003795
+detalhada_solar.png,consumo repetido em duas linhas e crédito de energia solar,8,8,True,False,,,0.0,imagem,3029.0,416.0,1.63,0.004087
+detalhada_solar_foto.jpg,"a mesma conta, em foto com letra miúda",7,8,False,True,"historico: leu [{""mes"": ""05/2026"", ""consumo"": 310.0}, {""mes"": ""06/2026"", ""consumo"": 290.0}, {""mes"": ""07/2026"", ""consumo"": 305.0}, {""mes"": ""08/2026"", ""consumo"": 301.0}, {""mes"": ""09/2026"", ""consumo"": 333.0}, {""mes"": ""10/2026"", ""consumo"": 320.0}]",,0.0,imagem,3029.0,416.0,1.69,0.004087
+detalhada_debito.pdf,débito anterior e multa somados no total,8,8,True,False,,,0.0,texto do PDF,1706.0,454.0,1.6,0.003181
+detalhada_agua_minimo.png,consumo medido (6) diferente do faturado (10),8,8,True,False,,,0.0,imagem,3029.0,331.0,1.36,0.003747
+detalhada_agua_foto.jpg,"parcelamento e devolução, em foto",7,8,False,True,"historico: leu [{""mes"": ""03/2026"", ""consumo"": 22.0}, {""mes"": ""04/2026"", ""consumo"": 25.0}, {""mes"": ""05/2026"", ""consumo"": 21.0}, {""mes"": ""06/2026"", ""consumo"": 23.0}, {""mes"": ""07/2026"", ""consumo"": null}, {""mes"": ""08/2026"", ""consumo"": 24.0}]",,0.0,imagem,3029.0,403.0,2.18,0.004035
+detalhada_combo.png,serviços inclusos no plano não são itens a somar,8,8,True,False,,,0.0,imagem,3029.0,193.0,1.14,0.003195
+cupom_de_mercado.png,documento que não é conta de consumo: recusar,1,1,True,False,,"este documento não parece ser uma conta de energia, água ou internet",0.0,imagem,3029.0,74.0,1.73,0.002719
